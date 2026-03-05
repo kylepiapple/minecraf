@@ -1,0 +1,12 @@
+{
+  "name": "minecraft-html-app",
+  "version": "1.0.0",
+  "description": "Minecraft HTML turned into a desktop app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}
